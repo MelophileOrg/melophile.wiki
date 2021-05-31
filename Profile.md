@@ -10,8 +10,8 @@ Your profile page gives you a broad overview of your library and music preferenc
    - [Averages](#averages)
    - [Likelyhoods](#likelyhoods)
    - [Charts](#charts)
-- Data
-- Requests
+- [Data](#data)
+- [Requests](#requests)
 
 # Privacy
 
@@ -34,4 +34,8 @@ Your profile can be set to either of the following privacy settings.
 # Likelyhoods
 
 # Charts
+
+# Data
+
+# Requests
 
