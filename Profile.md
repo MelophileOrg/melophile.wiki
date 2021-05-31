@@ -10,6 +10,8 @@ Your profile page gives you a broad overview of your library and music preferenc
    - [Averages](#averages)
    - [Likelyhoods](#likelyhoods)
    - [Charts](#charts)
+- Data
+- Requests
 
 # Privacy
 
