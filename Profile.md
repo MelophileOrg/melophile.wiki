@@ -1,5 +1,11 @@
 Your profile page gives you a broad overview of your library and music preferences!
 
+# Table of Contents
+
+- [Intent](#intent)
+- [Privacy](#privacy)
+- [Sections](#sections)
+
 # Sections
 
 - [Numerics](#numerics)
@@ -7,6 +13,17 @@ Your profile page gives you a broad overview of your library and music preferenc
 - Distributions
 - Averages
 - Likelyhoods
+- Charts
 
 # Numerics
+
+# Timelines
+
+# Distributions
+
+# Averages
+
+# Likelyhoods
+
+# Charts
 
