@@ -3,7 +3,13 @@ Your profile page gives you a broad overview of your library and music preferenc
 # Table of Contents
 
 - [Privacy](#privacy)
-- [Sections](#sections)
+- Sections
+   - [Numerics](#numerics)
+   - Timelines
+   - Distributions
+   - Averages
+   - Likelyhoods
+   - Charts
 
 # Privacy
 
@@ -14,15 +20,6 @@ Your profile can be set to either of the following privacy settings.
 | Private  | No one but the owner can see the profile by default.                                               |
 | Unlisted | Profiles are public but will not be featured. User's can only view the profile with a direct link. |
 | Public   | Profile is public and has the chance of being featured.                                            |
-
-# Sections
-
-- [Numerics](#numerics)
-- Timelines
-- Distributions
-- Averages
-- Likelyhoods
-- Charts
 
 # Numerics
 
