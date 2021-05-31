@@ -1,10 +1,7 @@
-# Intent
-
 Your profile page gives you a broad overview of your library and music preferences. The intent is to create a shareable page that can give others a full sense of your music history and taste. The page has a variety of privacy options.
 
 # Table of Contents
 
-- [Intent](#intent)
 - [Privacy](#privacy)
 - [Sections](#sections)
 
