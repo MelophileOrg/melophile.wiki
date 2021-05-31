@@ -12,8 +12,6 @@ Your profile page gives you a broad overview of your library and music preferenc
 
 # Sections
 
-# Sections
-
 - [Numerics](#numerics)
 - Timelines
 - Distributions
