@@ -5,11 +5,11 @@ Your profile page gives you a broad overview of your library and music preferenc
 - [Privacy](#privacy)
 - Sections
    - [Numerics](#numerics)
-   - Timelines
-   - Distributions
-   - Averages
-   - Likelyhoods
-   - Charts
+   - [Timelines](#timelines)
+   - [Distributions](#distributions)
+   - [Averages](#averages)
+   - [Likelyhoods](#likelyhoods)
+   - [Charts](#charts)
 
 # Privacy
 
