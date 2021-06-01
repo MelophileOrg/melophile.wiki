@@ -12,7 +12,7 @@ Welcome to Melophile!
 - [Library Page](https://github.com/MelophileOrg/melophile/wiki/Library-Page)
 - [Track Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Track-Analysis-Page)
 - [Artist Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Artist-Analysis-Page)
-- Album Analysis Page
+- [Album Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Album-Analysis-Page)
 - [Playlist Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Playlist-Analysis-Page)
 - [Genre Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Genre-Analysis-Page)
 - Charts Page
