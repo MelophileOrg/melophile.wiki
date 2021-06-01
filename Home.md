@@ -1,6 +1,6 @@
 Welcome to Melophile!
 
-# Pages
+# Web Pages
 
 - Landing
 - About
