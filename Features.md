@@ -1,5 +1,8 @@
 - Profile
 
+- Search
+- Discover
+
 - Track Analysis
 - Artist Analysis
 - Album Analysis
