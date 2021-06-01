@@ -2,7 +2,7 @@ Welcome to Melophile!
 
 # Web Pages
 
-- Landing
+- [Landing](https://github.com/MelophileOrg/melophile/wiki/Landing-Page)
 - About
 - Support
 - Feed
