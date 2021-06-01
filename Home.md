@@ -11,7 +11,7 @@ Welcome to Melophile!
 - Discover
 - Library
 - [Track Analysis](https://github.com/MelophileOrg/melophile/wiki/Track-Analysis-Page)
-- Artist Analysis
+- [Artist Analysis](https://github.com/MelophileOrg/melophile/wiki/Artist-Analysis-Page)
 - Album Analysis
 - [Playlist Analysis](https://github.com/MelophileOrg/melophile/wiki/Playlist-Analysis-Page)
 - Genre Analysis
