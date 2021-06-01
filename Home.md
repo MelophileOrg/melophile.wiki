@@ -8,7 +8,7 @@ Welcome to Melophile!
 - [Feed Page](https://github.com/MelophileOrg/melophile/wiki/Feed-Page)
 - [Profile Page](https://github.com/MelophileOrg/melophile/wiki/Profile-Page)
 - [Search Page](https://github.com/MelophileOrg/melophile/wiki/Search-Page)
-- Discover Page
+- [Discover Page](https://github.com/MelophileOrg/melophile/wiki/Discover-Page)
 - Library Page
 - [Track Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Track-Analysis-Page)
 - [Artist Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Artist-Analysis-Page)
