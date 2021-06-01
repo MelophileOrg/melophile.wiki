@@ -10,7 +10,7 @@ Welcome to Melophile!
 - Search
 - Discover
 - Library
-- Track Analysis
+- [Track Analysis](https://github.com/MelophileOrg/melophile/wiki/Track-Analysis-Page)
 - Artist Analysis
 - Album Analysis
 - Playlist Analysis
