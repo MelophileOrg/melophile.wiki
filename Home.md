@@ -2,11 +2,11 @@ Welcome to Melophile!
 
 # Web Pages
 
-- [Landing](https://github.com/MelophileOrg/melophile/wiki/Landing-Page)
+- [Landing Page](https://github.com/MelophileOrg/melophile/wiki/Landing-Page)
 - About
 - Support
 - Feed
-- Profile
+- [Profile Page](https://github.com/MelophileOrg/melophile/wiki/Profile-Page)
 - Search
 - Discover
 - Library
