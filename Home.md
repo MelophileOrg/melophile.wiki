@@ -17,7 +17,7 @@ Welcome to Melophile!
 - [Genre Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Genre-Analysis-Page)
 - [Charts Page](https://github.com/MelophileOrg/melophile/wiki/Charts-Page)
 - [Top Played Charts Page](https://github.com/MelophileOrg/melophile/wiki/Top-Played-Charts-Page)
-- Top Saved Charts Page
+- [Top Saved Charts Page](https://github.com/MelophileOrg/melophile/wiki/Top-Saved-Charts-Page)
 - Extremes Charts Page
 - History Page
 - Year Analysis Page
