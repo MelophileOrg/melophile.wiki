@@ -3,7 +3,7 @@ DESCRIPTION
 # Table of Contents
 
 - [Tabs](#tabs)
-- [Sections](#sections
+- [Sections](#sections)
 - [Data](#data)
 - [Requests](#requests)
 
