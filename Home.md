@@ -13,7 +13,7 @@ Welcome to Melophile!
 - [Track Analysis](https://github.com/MelophileOrg/melophile/wiki/Track-Analysis-Page)
 - Artist Analysis
 - Album Analysis
-- Playlist Analysis
+- [Playlist Analysis](https://github.com/MelophileOrg/melophile/wiki/Playlist-Analysis-Page)
 - Genre Analysis
 - Charts
 - Top Played Charts
