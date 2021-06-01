@@ -20,6 +20,6 @@ Welcome to Melophile!
 - [Top Saved Charts Page](https://github.com/MelophileOrg/melophile/wiki/Top-Saved-Charts-Page)
 - [Extremes Charts Page](https://github.com/MelophileOrg/melophile/wiki/Extremes-Charts-Page)
 - [History Page](https://github.com/MelophileOrg/melophile/wiki/History-Page)
-- Year Analysis Page
+- [Year Analysis Page](https://github.com/MelophileOrg/melophile/wiki/Year-Analysis-Page)
 - Month Analysis Page
 - Callback Page
