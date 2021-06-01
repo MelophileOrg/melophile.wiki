@@ -3,7 +3,7 @@ Welcome to Melophile!
 # Web Pages
 
 - [Landing Page](https://github.com/MelophileOrg/melophile/wiki/Landing-Page)
-- About Page
+- [About Page](https://github.com/MelophileOrg/melophile/wiki/About-Page)
 - Support Page
 - Feed Page
 - [Profile Page](https://github.com/MelophileOrg/melophile/wiki/Profile-Page)
