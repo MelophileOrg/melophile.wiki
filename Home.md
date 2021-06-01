@@ -14,7 +14,7 @@ Welcome to Melophile!
 - [Artist Analysis](https://github.com/MelophileOrg/melophile/wiki/Artist-Analysis-Page)
 - Album Analysis
 - [Playlist Analysis](https://github.com/MelophileOrg/melophile/wiki/Playlist-Analysis-Page)
-- Genre Analysis
+- [Genre Analysis](https://github.com/MelophileOrg/melophile/wiki/Genre-Analysis-Page)
 - Charts
 - Top Played Charts
 - Top Saved Charts
