@@ -21,8 +21,12 @@ Your profile can be set to either of the following privacy settings.
 | Setting  | Description                                                                                        |
 |----------|----------------------------------------------------------------------------------------------------|
 | Private  | No one but the owner can see the profile by default.                                               |
-| Unlisted | Profiles are public but will not be featured. User's can only view the profile with a direct link. |
+| Unlisted | Profiles are public but will not be featured. Users can only view the profile with a direct link. |
 | Public   | Profile is public and has the chance of being featured.                                            |
+
+The goal is to come up with some privacy settings with follow requests. Spotify already has a follow feature, but this would focus on your Melophile profile. The feature must be named and described clearly to avoid confusion.
+
+For now these three settings should do the trick.
 
 # Tabs
 
