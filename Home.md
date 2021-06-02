@@ -1,4 +1,10 @@
-Welcome to Melophile!
+<p align="center">
+   <img src="./assets/images/logo.png"></img>
+</p>
+
+<p align="center">
+   Welcome to the Melophile Wiki!
+</p>
 
 # Web Pages
 
