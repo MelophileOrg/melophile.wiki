@@ -3,6 +3,7 @@ Your profile page gives you a broad overview of your library and music preferenc
 # Table of Contents
 
 - [Privacy](#privacy)
+- [Tabs](#tabs)
 - Sections
    - [Numerics](#numerics)
    - [Timelines](#timelines)
@@ -22,6 +23,13 @@ Your profile can be set to either of the following privacy settings.
 | Private  | No one but the owner can see the profile by default.                                               |
 | Unlisted | Profiles are public but will not be featured. User's can only view the profile with a direct link. |
 | Public   | Profile is public and has the chance of being featured.                                            |
+
+# Tabs
+
+| Name     | ID | Description                                                          |
+|----------|----|----------------------------------------------------------------------|
+| Overview | 1  | An overview of your library.                                         |
+| Charts   | 2  | Your chart overview page, displaying top items from multiple charts. |
 
 # Numerics
 
