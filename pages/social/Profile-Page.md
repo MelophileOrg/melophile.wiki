@@ -37,13 +37,65 @@ For now these three settings should do the trick.
 
 # Numerics
 
+The numerics section will display simple numerical data about your music library.
+
+These will be displayed as basic numbers.
+
+- Number of Tracks Liked
+- Number of Artists Liked
+- Number of Playlists
+- Number of Genres
+
+It should be noted that the number of artists followed is based on artists you've actually followed through Spotify's UI, not artists of which you have tracks from.
+
+There will be a feature to allow you to automatically follow artists.
+
 # Timelines
+
+The timeline section will cover a variety of graphs showing your history with Spotify. Data with timestamps is limited to tracks liked due to API limitations.
+
+The section will include some of these graphs...
+
+- Timeline of Number of Tracks Liked
+- Timeline of Happiness of Tracks Liked
+- Timeline of Danceability of Tracks Liked
+- Timeline of Energy of Tracks Liked
+- Timeline of most Liked Artists
+- Timeline of most Liked Genres
 
 # Distributions
 
+The distrubtions section will graph out the distributions of an audio feature for your whole library.
+
+You will be able to view a distribution of:
+
+- Happiness
+- Danceability
+- Energy
+
 # Averages
 
+The averages section will display the average of each audio feature.
+
+- Happiness
+- Danceability
+- Energy
+
 # Likelyhoods
+
+The averages section will display the likelyhood a song is:
+
+- Live
+- Instrumental
+- Speechy
+
+# Stats
+
+The Stats section will show you averages of the following audio features:
+
+- Average Tempo
+- Most Common Key
+- Most Common Mode
 
 # Charts
 
