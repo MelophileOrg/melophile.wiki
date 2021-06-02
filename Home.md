@@ -1,5 +1,5 @@
 <p align="center">
-   <img src="./assets/images/logo.png"></img>
+   <img src="https://github.com/MelophileOrg/melophile/wiki/logo.png"></img>
 </p>
 
 <p align="center">
