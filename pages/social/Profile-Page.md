@@ -99,7 +99,21 @@ The Stats section will show you averages of the following audio features:
 
 # Charts
 
+The Charts section has its own dedicated tab. From here, others can view your Chart overview page.
+
+- Top Played Tracks
+- Top Played Artists
+- Top Liked Genres
+- Most Happy Songs
+- Least Happy Songs
+- Most Danceable Songs
+- Least Danceable Songs
+- Most Energetic Songs
+- Least Energetic Songs
+
 # Data
+
+
 
 # Requests
 

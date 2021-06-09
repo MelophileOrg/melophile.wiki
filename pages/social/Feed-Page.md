@@ -3,17 +3,16 @@ DESCRIPTION
 # Table of Contents
 
 - [Tabs](#tabs)
-- [Sections](#sections)
+- Sections
+    - [Feed](#feed)
 - [Data](#data)
 - [Requests](#requests)
 
-# Tabs
+# Feed
 
-- 
+Timeline of posts from artists you follow.
 
-# Sections
-
-TABLE
+Timeline of friend's posts
 
 # Data
 

@@ -1,24 +1,38 @@
-DESCRIPTION
+The landing page is made to encourage new user's to make an account, as well as describe some of the features.
 
 # Table of Contents
 
-- [Tabs](#tabs)
-- [Sections](#sections)
-- [Data](#data)
-- [Requests](#requests)
+- Sections
+    - [Intro](#intro)
+    - [Charts](#charts)
+    - [Graphs](#graphs)
+    - [Profiles](#[rofiles)
+    - [Numerics](#numerics)
+    - [Posts](#posts)
 
-# Tabs
+# Intro
 
-- 
+Hook and intro paragraph.
 
-# Sections
+Sign in and Learn More page.
 
-TABLE
+# Charts
 
-# Data
+Show someone's charts and explain
 
-TABLE
+# Graphs
 
-# Requests
+Show timeline
+Exaplain details
 
-TABLE
+# Profiles
+
+Show off top profiles
+
+# Numerics
+
+Number of users
+
+# Posts
+
+Show posts and describe social
